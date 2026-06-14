@@ -105,27 +105,27 @@ As the **Founder of SBM Tech**, I lead the vision and technical execution of our
 
 ### Infosys Springboard
 * **Database and SQL** — *Infosys Springboard*
-  * *Issued: May 24, 2026* | [View Certificate](YOUR_LINK_HERE)
+  * *Issued: May 24, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/database%20%26%20sql.pdf)
 * **Data Structures and Algorithms using Java** — *Infosys Springboard*
-  * *Issued: April 18, 2026* | [View Certificate](YOUR_LINK_HERE)
+  * *Issued: April 18, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/Data%20Structures%20and%20Algorithms%20using%20Java.pdf)
 * **Agile Scrum in Practice** — *Infosys Springboard*
-  * *Issued: April 17, 2026* | [View Certificate](YOUR_LINK_HERE)
+  * *Issued: April 17, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/Agile%20Scrum.pdf)
 * **Java Foundation Certification** — *Infosys | Springboard*
-  * *Issued: April 17, 2026* | [View Certificate](YOUR_LINK_HERE)
-* **Database Management System Part - 2** — *Infosys Springboard*
-  * *Issued: April 16, 2026* | [View Certificate](YOUR_LINK_HERE)
-* **Introduction to NoSQL databases** — *Infosys Springboard*
-  * *Issued: April 16, 2026* | [View Certificate](YOUR_LINK_HERE)
-* **Software Engineering and Agile software development** — *Infosys Springboard*
-  * *Issued: April 16, 2026* | [View Certificate](YOUR_LINK_HERE)
+  * *Issued: April 17, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/Java%20Foundation%20Certification.pdf)
 * **Database Management System Part - 1** — *Infosys Springboard*
-  * *Issued: April 15, 2026* | [View Certificate](YOUR_LINK_HERE)
+  * *Issued: April 15, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/Database%20Management%20System%20Part%20-%201.pdf)
+* **Introduction to NoSQL databases** — *Infosys Springboard*
+  * *Issued: April 16, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/Introduction%20to%20NoSQL%20databases.pdf)
+* **Software Engineering and Agile software development** — *Infosys Springboard*
+  * *Issued: April 16, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/Software%20Engineering%20and%20Agile%20software%20development.pdf)
+* **Database Management System Part - 2** — *Infosys Springboard*
+  * *Issued: April 16, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/Database%20Management%20System%20Part%20-%202.pdf)
 * **Programming using Java** — *Infosys Springboard*
-  * *Issued: April 14, 2026* | [View Certificate](YOUR_LINK_HERE)
+  * *Issued: April 14, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/programming%20using%20java.pdf)
 
 ### E & ICT Academy, IIT Kanpur
 * **Digital Marketing-Comprehensive Study** — *E & ICT Academy, IIT Kanpur*
-  * *Issued: 19-11-2024* | [View Certificate](YOUR_LINK_HERE)
+  * *Issued: 19-11-2024* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/Digital%20marketing%20%20IITK%20(1).pdf)
 
 ---
 
