@@ -30,32 +30,31 @@ As the **Founder of SBM Tech**, I lead the vision and technical execution of our
 
 ---
 
-## 🛠️ Technical Skills
+### 🛠️ Technical Skills
 
-### Backend & Core
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white" alt="Hibernate" />
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=databricks&logoColor=white" alt="REST API" />
-</p>
+**Backend & Core**
+* Java
+* Spring
+* Hibernate & JPA
+* Spring Security
+* Spring AI
+* Spring Boot
+* REST APIs
 
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-</p>
+**Frontend**
+* HTML5
+* CSS3
+* JavaScript
 
-### Database & Tools
-<p>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-</p>
-
+**Database & Tools**
+* DBMS
+* MySQL
+* Oracle
+* Git
+* GitHub
+* Docker
+* IntelliJ IDEA
+* VS Code
 ---
 
 ## 💻 Featured Projects
