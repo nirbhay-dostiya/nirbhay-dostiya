@@ -3,15 +3,13 @@
 </div>
 
 <div align="center">
-  <a href="https://linkedin.com/in/your-linkedin" target="_blank">
+  <a href="https://linkedin.com/in/sbm-nirbhay" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:nirbhaykumarraj1998@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://twitter.com/your-twitter" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
+  
 </div>
 
 ---
@@ -103,9 +101,31 @@ As the **Founder of SBM Tech**, I lead the vision and technical execution of our
 * **Core Computer Science:** Deepening my understanding of operating systems theory, specifically resource management and process synchronization.
 * **Enterprise Reliability:** Building robust systems by consistently writing comprehensive automated test cases for edge-case scenarios.
 
-### Certifications
-* *(Add your latest Java/Backend certification here)*
-* *(Add your latest Web Development certification here)*
+## 🏆 Certifications
+
+### Infosys Springboard
+* **Database and SQL** — *Infosys Springboard*
+  * *Issued: May 24, 2026* | [View Certificate](YOUR_LINK_HERE)
+* **Data Structures and Algorithms using Java** — *Infosys Springboard*
+  * *Issued: April 18, 2026* | [View Certificate](YOUR_LINK_HERE)
+* **Agile Scrum in Practice** — *Infosys Springboard*
+  * *Issued: April 17, 2026* | [View Certificate](YOUR_LINK_HERE)
+* **Java Foundation Certification** — *Infosys | Springboard*
+  * *Issued: April 17, 2026* | [View Certificate](YOUR_LINK_HERE)
+* **Database Management System Part - 2** — *Infosys Springboard*
+  * *Issued: April 16, 2026* | [View Certificate](YOUR_LINK_HERE)
+* **Introduction to NoSQL databases** — *Infosys Springboard*
+  * *Issued: April 16, 2026* | [View Certificate](YOUR_LINK_HERE)
+* **Software Engineering and Agile software development** — *Infosys Springboard*
+  * *Issued: April 16, 2026* | [View Certificate](YOUR_LINK_HERE)
+* **Database Management System Part - 1** — *Infosys Springboard*
+  * *Issued: April 15, 2026* | [View Certificate](YOUR_LINK_HERE)
+* **Programming using Java** — *Infosys Springboard*
+  * *Issued: April 14, 2026* | [View Certificate](YOUR_LINK_HERE)
+
+### E & ICT Academy, IIT Kanpur
+* **Digital Marketing-Comprehensive Study** — *E & ICT Academy, IIT Kanpur*
+  * *Issued: 19-11-2024* | [View Certificate](YOUR_LINK_HERE)
 
 ---
 
