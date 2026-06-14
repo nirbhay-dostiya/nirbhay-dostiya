@@ -123,7 +123,7 @@ As the **Founder of SBM Tech**, I lead the vision and technical execution of our
 * **Programming using Java** — *Infosys Springboard*
   * *Issued: April 14, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/programming%20using%20java.pdf)
 * **Data Structure & Backend with Java** — *Board Infinity By coursera*
-  * *Issued: April 14, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/java%20backend.pdf)
+  * *Issued: March 10, 2026* | [View Certificate](https://github.com/nirbhay-dostiya/nirbhay-dostiya/blob/main/java%20backend.pdf)
 
 ### E & ICT Academy, IIT Kanpur
 * **Digital Marketing-Comprehensive Study** — *E & ICT Academy, IIT Kanpur*
