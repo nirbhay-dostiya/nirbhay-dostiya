@@ -18,7 +18,6 @@
 
 I am a passionate **Java Full Stack Developer** and B.Tech Computer Science Engineering student from India. I thrive on architecting robust backend systems and creating seamless digital experiences. My core focus lies in **Java**, **Spring Boot**, and building scalable enterprise applications.
 
-* 🎓 **Education:** B.Tech in Computer Science Engineering.
 * 🎯 **Career Goals:** Secure software engineering roles in top-tier companies, master microservices architecture, and become a highly proficient Backend Developer.
 * 🤝 **Collaboration:** Actively looking to contribute to open-source projects and collaborate on complex enterprise applications.
 
